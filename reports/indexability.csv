@@ -1,0 +1,7 @@
+url,rel,score,verdict,failing
+/,index.html,82,WORTHY,sitemap;title;meta_description;structured_data
+/blog/,blog/index.html,68,NOT-INDEXABLE,canonical;sitemap;word_count;title;meta_description;structured_data
+/konsultan/,konsultan/index.html,78,FIX-FIRST,sitemap;word_count;title;meta_description;structured_data
+/kontak-kami/,kontak-kami/index.html,78,FIX-FIRST,sitemap;word_count;title;meta_description;structured_data
+/layanan/,layanan/index.html,82,WORTHY,sitemap;title;meta_description;structured_data
+/tentang-kami/,tentang-kami/index.html,78,FIX-FIRST,sitemap;word_count;title;meta_description;structured_data
